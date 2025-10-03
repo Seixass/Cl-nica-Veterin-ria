@@ -1,0 +1,11 @@
+package Application;
+
+public class Main {
+
+	public static void main(String[] args) {
+		System.out.println("Resumo do Atendimento: /n");
+		System.out.println("Olá Mundo!");
+
+	}
+
+}
